@@ -4,6 +4,9 @@ Add Levels
 ## Description
 Create a series of levels above or below the selected level. Positive numerical input will generate levels above selected level, negative will result in below.
 
+## Thumbnail
+<img src="https://github.com/johnpierson/DynamoPlayerSamples/blob/main/Thumbnails/AddLevels.png" width="200"/>
+
 ## Inputs
 - Select a Level _(Renamed levels dropdown)_
 - Number of New Levels to Create _(Renamed integer slider)_
