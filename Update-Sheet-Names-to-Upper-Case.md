@@ -5,7 +5,7 @@ Update Sheet Names to Upper Case
 Update all sheet names in the active model to upper case.
 
 ## Inputs
-none
+Select Sheets _(Renamed Element Types Node, optional input)_
 
 ## Outputs
 Sheets with Names Converted _(Renamed Watch Node)_
