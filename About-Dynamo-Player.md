@@ -14,7 +14,7 @@ This workflow pops up a message about Dynamo Player.
 - Result _(Renamed Watch Node)_
 
 ## Image
-![](https://github.com/johnpierson/DynamoPlayerSamples/blob/main/GraphImages/2.13.x/About%20Dynamo%20Player.png)
+![](https://github.com/johnpierson/DynamoPlayerSamples/blob/main/GraphImages/2.13.x/About%20DynamoPlayer.png)
 
 ---
 
