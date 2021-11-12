@@ -1,0 +1,21 @@
+## Name
+Update Sheet Names to Upper Case
+
+## Description
+Update all sheet names in the active model to upper case.
+
+### Inputs
+none
+
+### Outputs
+Sheets with Names Converted
+
+### Image
+![](https://github.com/johnpierson/DynamoPlayerSamples/blob/main/GraphImages/2.13.x/Update%20Sheet%20Names%20to%20Upper%20Case.png)
+
+---
+
+### Differences After 2.13 upgrade
+- Fix overlap
+- Added watch node for output.
+- Grouped nodes accordingly
