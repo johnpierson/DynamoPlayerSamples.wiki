@@ -20,3 +20,6 @@ New Levels _(Renamed Watch Node)_
 - Fix overlap
 - Added watch node for output.
 - Grouped nodes accordingly
+
+# Outstanding Tasks
+- [ ] [#2](https://github.com/johnpierson/DynamoPlayerSamples/issues/2)
