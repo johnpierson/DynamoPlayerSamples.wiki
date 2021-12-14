@@ -1,8 +1,8 @@
 ## Name
-Update Sheet Names to Upper Case
+Delete Mark Values from MEP Content
 
 ## Description
-Update all sheet names in the active model to upper case.
+This workflow gets all elements from Revit MEP categories in the model, and sets their Mark parameter values to empty.
 
 ## Thumbnail
 <img src="https://github.com/johnpierson/DynamoPlayerSamples/blob/main/Thumbnails/Delete%20Mark%20Values%20from%20MEP%20Content.png" width="200"/>
